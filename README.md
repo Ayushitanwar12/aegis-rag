@@ -123,3 +123,12 @@ npm run test:isolation
 2.  **Expect**: The assistant executes the `save_task` tool.
 3.  Click the **Tasks** tab in the right-hand panel: You will see your task added there in real-time.
 4.  Click the **Logs** tab: You will see the tool execution logs and JSON arguments.
+
+---
+
+## 🌐 Deployment
+
+This project is built using Next.js and compiles cleanly into a production bundle. It is deployed live:
+*   **Live Production URL**: [https://aegis-rag-livid.vercel.app](https://aegis-rag-livid.vercel.app)
+*   **Platform**: Vercel (linked directly to the GitHub repository for automatic builds on push).
+
